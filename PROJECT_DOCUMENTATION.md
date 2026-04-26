@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Candidate** | Sakshi Tapare |
-| **Email** | vedantallin@gmail.com |
+| **Email** | taparesakshi@gmail.com |
 | **Date** | April 2026 |
 | **Time taken** | ~24 hours |
 | **Live demo** | https://olo-chatbot-push.vercel.app |
